@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commercial Banking Final Review</title>
+<meta name="description" content="Study site for the Commercial Banking final: chapter review, formula sheet, calculation practice, practice problems, quizzes, and Exams 1 and 2 review.">
+<script>
+/* Light mode is the default. Apply a saved choice before the page paints. */
+try{var t=JSON.parse(localStorage.getItem('bk-theme'));document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site" id="site-header">
+ <div class="container">
+  <div class="topbar">
+   <a class="brand" href="#/home">Commercial Banking <span>Final Review</span></a>
+   <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to dark mode" title="Toggle dark mode">
+    <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+   </button>
+  </div>
+  <nav class="tabs" id="main-tabs" aria-label="Main">
+   <a href="#/home" data-view="home">Home</a>
+   <a href="#/review" data-view="review">Chapter Review</a>
+   <a href="#/formulas" data-view="formulas">Formula Sheet</a>
+   <a href="#/calculations" data-view="calculations">Calculation Practice</a>
+   <a href="#/practice" data-view="practice">Practice Problems</a>
+   <a href="#/quiz" data-view="quiz">Concept Quiz</a>
+   <a href="#/written" data-view="written">Written Questions</a>
+   <a href="#/exams" data-view="exams">Exams 1 &amp; 2</a>
+  </nav>
+ </div>
+</header>
+
+<main id="main" class="container">
+
+<!-- HOME -->
+<section class="view" data-view="home" hidden>
+ <h1 tabindex="-1">Commercial Banking Final Review</h1>
+ <p class="intro">The final is worth 150 points. 100 points cover the new material: Credit Risk I and II, Operational Risk, Futures and Forwards, and Swaps. The remaining 50 points come from the units tested on Exams 1 and 2.</p>
+
+ <div class="home-grid">
+  <div>
+   <section class="home-block">
+    <h2>Exam breakdown</h2>
+    <div class="split" aria-hidden="true"><i class="split-new"></i><i class="split-old"></i></div>
+    <table class="plain">
+     <tbody>
+      <tr><td><span class="swatch swatch-new"></span>New material <span class="muted">(Chapters 10, 17, 23, 25)</span></td><td class="n">100 points</td></tr>
+      <tr><td><span class="swatch swatch-old"></span>Previous units <span class="muted">(Exams 1 and 2)</span></td><td class="n">50 points</td></tr>
+      <tr class="total"><td>Total</td><td class="n">150 points</td></tr>
+     </tbody>
+    </table>
+   </section>
+
+   <section class="home-block">
+    <h2>Exam format</h2>
+    <p class="muted">Based on Exams 1 and 2.</p>
+    <ol class="list">
+     <li><b>True/false and multiple choice</b> make up most of the exam, 2 points each. They test definitions and the direction of effects ("which way does this go").</li>
+     <li><b>Four to six calculations</b>, entered as numbers and graded within a small margin. Round the way the question asks.</li>
+     <li><b>Two short written answers</b> that ask you to explain a concept and compare two methods.</li>
+    </ol>
+   </section>
+
+   <section class="home-block">
+    <h2>Recommended study order</h2>
+    <ol class="list">
+     <li>Read the <a href="#/review">Chapter Review</a>.</li>
+     <li>Learn the <a href="#/formulas">Formula Sheet</a>.</li>
+     <li>Use <a href="#/calculations">Calculation Practice</a> until the setups are routine.</li>
+     <li>Work through the <a href="#/practice">Practice Problems</a>.</li>
+     <li>Take the <a href="#/quiz">Concept Quiz</a>.</li>
+     <li>Practice the <a href="#/written">Written Questions</a> out loud.</li>
+     <li>Review <a href="#/exams">Exams 1 &amp; 2</a> for the remaining 50 points.</li>
+    </ol>
+   </section>
+  </div>
+
+  <div>
+   <section class="home-block">
+    <h2>Progress</h2>
+    <div class="progress-rows" id="home-progress"></div>
+   </section>
+
+   <section class="home-block">
+    <h2>Study sections</h2>
+    <ul class="section-links">
+     <li><a href="#/review">Chapter Review</a><span>Notes for each new chapter</span></li>
+     <li><a href="#/formulas">Formula Sheet</a><span>Formulas grouped by chapter, with search</span></li>
+     <li><a href="#/calculations">Calculation Practice</a><span>Generated problems with worked solutions</span></li>
+     <li><a href="#/practice">Practice Problems</a><span>Textbook and slide problems with answers</span></li>
+     <li><a href="#/quiz">Concept Quiz</a><span>True/false and multiple choice</span></li>
+     <li><a href="#/written">Written Questions</a><span>Model answers for short responses</span></li>
+     <li><a href="#/exams">Exams 1 &amp; 2</a><span>Concepts, formulas, problems, and quiz</span></li>
+    </ul>
+   </section>
+  </div>
+ </div>
+</section>
+
+<!-- CHAPTER REVIEW -->
+<section class="view" data-view="review" hidden>
+ <h1 tabindex="-1">Chapter Review</h1>
+ <p class="intro">Notes on the new material, one chapter at a time. Each chapter ends with a common mistake that tends to show up in true/false questions.</p>
+ <nav class="subtabs" id="review-tabs" aria-label="Chapters"></nav>
+ <div id="review-body"></div>
+</section>
+
+<!-- FORMULA SHEET -->
+<section class="view" data-view="formulas" hidden>
+ <h1 tabindex="-1">Formula Sheet</h1>
+ <p class="intro">Formulas from the slides that turn into calculation questions, grouped by chapter. Each entry lists when to use it, what the variables mean, and the decision rule where there is one.</p>
+ <div class="toolbar">
+  <div class="chips" id="formula-filters" role="group" aria-label="Filter by chapter"></div>
+  <label class="search">
+   <span class="sr-only">Search formulas</span>
+   <input type="search" id="formula-search" placeholder="Search formulas" autocomplete="off">
+  </label>
+ </div>
+ <div id="formula-list"></div>
+ <p class="empty" id="formula-empty" hidden>No formulas match your search.</p>
+
+ <section class="f-group" id="hedge-table">
+  <h2>Hedging direction by exposure</h2>
+  <div class="scroll"><table>
+   <thead><tr><th>Your exposure</th><th>Loses value when</th><th>Futures / forwards</th><th>Swap</th></tr></thead>
+   <tbody>
+    <tr><td>Positive duration gap (D<sub>A</sub> &gt; kD<sub>L</sub>), long fixed assets, short funding. Classic thrift.</td><td>Rates rise</td><td><b>Sell</b> (short) futures</td><td><b>Buy</b> a swap: pay fixed, receive floating</td></tr>
+    <tr><td>Negative duration gap, floating assets funded with fixed debt. Classic money center bank.</td><td>Rates fall</td><td><b>Buy</b> (long) futures</td><td><b>Sell</b> a swap: pay floating, receive fixed</td></tr>
+    <tr><td>Holding bonds you'll sell later</td><td>Rates rise</td><td>Sell forward</td><td></td></tr>
+    <tr><td>Planning to buy bonds later</td><td>Rates fall</td><td>Buy forward</td><td></td></tr>
+   </tbody>
+  </table></div>
+  <p class="small">Futures prices move opposite to rates. Short futures gain when rates rise, long futures gain when rates fall. T-bond futures are $100,000 face, so a quote of 95 means $95,000, and 101-13 means 101 and 13/32.</p>
+ </section>
+</section>
+
+<!-- CALCULATION PRACTICE -->
+<section class="view" data-view="calculations" hidden>
+ <h1 tabindex="-1">Calculation Practice</h1>
+ <p class="intro">Each problem uses new numbers in the same setup as the exam. Enter your answer, check it, and review the worked solution if you miss. Answers within a small margin are accepted.</p>
+ <div class="calc">
+  <div class="calc-types">
+   <h2 class="label" id="calc-types-label">Problem type</h2>
+   <div class="types" id="calc-types" role="group" aria-labelledby="calc-types-label"></div>
+  </div>
+  <div class="calc-panel">
+   <div class="calc-head">
+    <span class="calc-type" id="calc-label"></span>
+    <span class="calc-score">Score <b id="calc-score">0 / 0</b> <button type="button" class="link-btn" id="calc-reset">Reset</button></span>
+   </div>
+   <div class="calc-q" id="calc-text" aria-live="polite"></div>
+   <form class="calc-form" id="calc-form">
+    <label class="sr-only" for="calc-input">Your answer</label>
+    <span class="calc-input-wrap"><input id="calc-input" inputmode="decimal" autocomplete="off" placeholder="Your answer"><span class="unit" id="calc-unit"></span></span>
+    <button type="submit" class="btn btn-primary">Check</button>
+    <button type="button" class="btn" id="calc-show">Show solution</button>
+    <button type="button" class="btn" id="calc-next">New problem</button>
+   </form>
+   <div class="calc-result" id="calc-result" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<!-- PRACTICE PROBLEMS -->
+<section class="view" data-view="practice" hidden>
+ <h1 tabindex="-1">Practice Problems</h1>
+ <p class="intro">Selected problems from Chapters 10, 17, 23, and 25, plus the loan analysis set from the Credit Risk Problems slides. Answers are condensed to what you would write on the exam. Mark each problem complete when you can solve it independently.</p>
+ <div id="practice"></div>
+</section>
+
+<!-- CONCEPT QUIZ -->
+<section class="view" data-view="quiz" hidden>
+ <h1 tabindex="-1">Concept Quiz</h1>
+ <p class="intro">True/false and multiple choice questions written in the style of the earlier exams. Select an answer to see whether it is correct and why.</p>
+ <div id="quiz"></div>
+</section>
+
+<!-- WRITTEN QUESTIONS -->
+<section class="view" data-view="written" hidden>
+ <h1 tabindex="-1">Written Questions</h1>
+ <p class="intro">Both earlier exams included two short questions asking you to explain and compare concepts. Answer each one out loud first, then open the model answer.</p>
+ <div id="written"></div>
+</section>
+
+<!-- EXAMS 1 & 2 -->
+<section class="view" data-view="exams" hidden>
+ <h1 tabindex="-1">Exams 1 &amp; 2</h1>
+ <p class="intro">The previous units account for 50 points. This section covers what FIs do, bank ratios, risk types, liquidity, repricing gap, and duration. Details such as which act did what are left out. Duration and the duration gap matter twice, since the futures and swap hedges are built on them.</p>
+ <nav class="subtabs" id="exam-tabs" aria-label="Exams 1 and 2 sections">
+  <a href="#/exams/concepts" data-sub="concepts">Concepts</a>
+  <a href="#/exams/formulas" data-sub="formulas">Formulas</a>
+  <a href="#/exams/problems" data-sub="problems">Practice Problems</a>
+  <a href="#/exams/quiz" data-sub="quiz">Quiz</a>
+ </nav>
+ <div class="sub" data-sub="concepts" hidden><div id="exam-concepts"></div></div>
+ <div class="sub" data-sub="formulas" hidden>
+  <h2 class="sub-title">Formulas from the first two units</h2>
+  <div id="exam-formulas"></div>
+ </div>
+ <div class="sub" data-sub="problems" hidden>
+  <h2 class="sub-title">Problems from Exams 1 and 2</h2>
+  <p class="intro">Calculations and written questions from the exam recordings, with the correct answers. Where points were lost, the note explains why.</p>
+  <div id="exam-problems"></div>
+ </div>
+ <div class="sub" data-sub="quiz" hidden>
+  <h2 class="sub-title">True/false and multiple choice from Exams 1 and 2</h2>
+  <p class="intro">Questions taken from the earlier exams, with the correct answers.</p>
+  <div id="exam-quiz"></div>
+ </div>
+</section>
+
+</main>
+
+<footer class="site container">
+ <p>Built from the course slides (Ch 10 Credit Risk I and II, Ch 17, Ch 23, Ch 25), the Saunders solution manuals, and the Exam 1 and 2 recordings. Where the solution manual or exam key appeared to be wrong, the note says so.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
